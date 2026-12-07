@@ -1,0 +1,25 @@
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #17100a; }
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: Georgia, "Times New Roman", serif;
+}
+.stage { width: min(1280px, 100vw); padding: 8px; }
+#game {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 0 0 1px rgba(242, 193, 78, 0.35), 0 18px 60px rgba(0, 0, 0, 0.6);
+  background: #241a12;
+  cursor: default;
+}
+.hint {
+  margin: 10px 4px 0;
+  color: #d9c49a;
+  font-size: 13px;
+  text-align: center;
+}
